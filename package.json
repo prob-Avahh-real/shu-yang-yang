@@ -13,7 +13,6 @@
     "mobile:ios": "npm run sync:ios && npm run open:ios",
     "apk:debug": "npm run sync:android && node ../../tools/run-gradle-android.mjs assembleDebug",
     "ios:build": "npm run sync:ios && xcodebuild -workspace ios/App/App.xcworkspace -scheme App -configuration Debug -sdk iphonesimulator -destination 'platform=iOS Simulator,name=iPhone 17' build",
-    "test": "node --test test/*.test.js",
     "test:coverage": "c8 --check-coverage --lines 90 node --test test/*.test.js"
   },
   "dependencies": {

@@ -13,17 +13,3 @@ ios/App/App/public/
 *.xcuserdata
 .idea/
 *.iml
-# Publish hygiene & bloat exclusions
-.env
-.env.*
-!.env.example
-.npm-cache/
-.build/
-DerivedData/
-.gradle/
-__pycache__/
-.venv/
-coverage/
-*.apk
-*.aab
-*.ipa
